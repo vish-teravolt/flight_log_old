@@ -1,0 +1,556 @@
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 132a07f53cddc61bca3c241eda1a9e148c696d43
+FW version: 1.13.0 80 (17629312)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: May 29 2022 18:09:44
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (0) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (0) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (0) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 0
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X04
+HW version: 0x00000000
+HW revision: 0x00000004
+FW git-hash: 6823cbc4140e29568f00e1211ae60e057adb1a1f
+FW version: Release 1.13.0 (17629439)
+OS: NuttX
+OS version: Release 10.2.0 (167903487)
+OS git-hash: 91bece51afbe7da9db12e3695cdbb4f4bba4bc83
+Build datetime: Jun  7 2022 21:34:10
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[param] reading from /fs/mtd_params
+
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+dmesg [39:100]
+cp [46:100]
+[init] importing from parameter backup
+HW arch: PX4_FMU_V6X
+HW type: V6X
+HW FMUM ID: 0x004
+HW BASE ID: 0x000
+PX4 git-hash: 99c40407ffd7ac184e2d7b4b293f36f10fe561ef
+PX4 version: Release 1.15.4 (17761535)
+OS: NuttX
+OS version: Release 11.0.0 (184549631)
+OS git-hash: 5d74bc138955e6f010a38e0f87f34e9a9019aecc
+Build datetime: Mar 20 2025 23:04:15
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[bsondump] reading from /fs/mtd_params
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+[init] importing from parameter backup
+[bsondump] reading from /fs/microsd/parameters_backup.bson
+BSON document size 799
+BSON_INT32:  CAL_ACC0_ID = 2424858
+BSON_INT32:  CAL_ACC0_PRIO = 50
+BSON_DOUBLE: CAL_ACC0_XOFF = 0.177787
+BSON_DOUBLE: CAL_ACC0_XSCALE = 1.006828
+BSON_DOUBLE: CAL_ACC0_YOFF = 0.031160
+BSON_DOUBLE: CAL_ACC0_YSCALE = 0.998990
+BSON_DOUBLE: CAL_ACC0_ZOFF = -0.022267
+BSON_DOUBLE: CAL_ACC0_ZSCALE = 0.980881
+BSON_INT32:  CAL_ACC1_ID = 2490386
+BSON_INT32:  CAL_ACC1_PRIO = 50
+BSON_DOUBLE: CAL_ACC1_XOFF = 0.080754
+BSON_DOUBLE: CAL_ACC1_YOFF = 0.034149
+BSON_DOUBLE: CAL_ACC1_ZOFF = -0.259253
+BSON_INT32:  CAL_ACC2_ID = 2752522
+BSON_INT32:  CAL_ACC2_PRIO = 50
+BSON_DOUBLE: CAL_ACC2_XOFF = -0.023119
+BSON_DOUBLE: CAL_ACC2_YOFF = -0.059539
+BSON_DOUBLE: CAL_ACC2_ZOFF = -0.058832
+BSON_INT32:  CAL_GYRO0_ID = 2424858
+BSON_INT32:  CAL_GYRO0_PRIO = 50
+BSON_DOUBLE: CAL_GYRO0_XOFF = -0.020658
+BSON_DOUBLE: CAL_GYRO0_YOFF = -0.009515
+BSON_DOUBLE: CAL_GYRO0_ZOFF = -0.004834
+BSON_INT32:  CAL_GYRO1_ID = 2490386
+BSON_INT32:  CAL_GYRO1_PRIO = 50
+BSON_DOUBLE: CAL_GYRO1_XOFF = 0.003288
+BSON_DOUBLE: CAL_GYRO1_YOFF = -0.010454
+BSON_DOUBLE: CAL_GYRO1_ZOFF = -0.009293
+BSON_INT32:  CAL_GYRO2_ID = 2752522
+BSON_INT32:  CAL_GYRO2_PRIO = 50
+BSON_DOUBLE: CAL_GYRO2_XOFF = 0.006549
+BSON_DOUBLE: CAL_GYRO2_YOFF = 0.005740
+BSON_DOUBLE: CAL_GYRO2_ZOFF = -0.005371
+BSON_INT32:  PWM_AUX_OUT = 1234
+BSON_INT32:  PWM_MAIN_OUT = 1234
+BSON_INT32:  RC_INPUT_PROTO = 1
+BSON_INT32:  SYS_AUTOSTART = 4001
+BSON_EOO
+BSON decoded 799 bytes (double:21, string:0, bin:0, bool:0, int32:16, int64:0)
+INFO  [param] importing from '/fs/microsd/parameters_backup.bson'
+WARN  [parameters] ignoring unrecognised parameter 'PWM_AUX_OUT'
+WARN  [parameters] ignoring unrecognised parameter 'PWM_MAIN_OUT'
+INFO  [parameters] BSON document size 799 bytes, decoded 799 bytes (INT32:16, FLOAT:21)
+INFO  [parameters] summary: 0/1889 (used/total)
+INFO  [parameters] file: /fs/mtd_params
+INFO  [parameters] storage array: 35/1889 elements (288 bytes total)
+INFO  [parameters] storage array (custom defaults): 0/1889 elements (256 bytes total)
+INFO  [parameters] auto save: on
+param: export: 0 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms
+param: find: 37 events
+param: get: 0 events
+param: set: 35 events, 259us elapsed, 7.40us avg, min 5us max 12us 1.479us rms
+dmesg [28:100]
+INFO  [param] selected parameter backup file /fs/microsd/parameters_backup.bson
+INFO  [netman] Network settings updated, rebooting....
+HW arch: PX4_FMU_V6X
+HW type: V6X
+HW FMUM ID: 0x004
+HW BASE ID: 0x000
+PX4 git-hash: 99c40407ffd7ac184e2d7b4b293f36f10fe561ef
+PX4 version: Release 1.15.4 (17761535)
+OS: NuttX
+OS version: Release 11.0.0 (184549631)
+OS git-hash: 5d74bc138955e6f010a38e0f87f34e9a9019aecc
+Build datetime: Mar 20 2025 23:04:15
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[bsondump] reading from /fs/mtd_params
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+[init] importing from parameter backup
+[bsondump] reading from /fs/microsd/parameters_backup.bson
+BSON document size 820
+BSON_INT32:  CAL_ACC0_ID = 2424858
+BSON_INT32:  CAL_ACC0_PRIO = 50
+BSON_DOUBLE: CAL_ACC0_XOFF = 0.177787
+BSON_DOUBLE: CAL_ACC0_XSCALE = 1.006828
+BSON_DOUBLE: CAL_ACC0_YOFF = 0.031160
+BSON_DOUBLE: CAL_ACC0_YSCALE = 0.998990
+BSON_DOUBLE: CAL_ACC0_ZOFF = -0.022267
+BSON_DOUBLE: CAL_ACC0_ZSCALE = 0.980881
+BSON_INT32:  CAL_ACC1_ID = 2490386
+BSON_INT32:  CAL_ACC1_PRIO = 50
+BSON_DOUBLE: CAL_ACC1_XOFF = 0.080754
+BSON_DOUBLE: CAL_ACC1_YOFF = 0.034149
+BSON_DOUBLE: CAL_ACC1_ZOFF = -0.259253
+BSON_INT32:  CAL_ACC2_ID = 2752522
+BSON_INT32:  CAL_ACC2_PRIO = 50
+BSON_DOUBLE: CAL_ACC2_XOFF = -0.023119
+BSON_DOUBLE: CAL_ACC2_YOFF = -0.059539
+BSON_DOUBLE: CAL_ACC2_ZOFF = -0.058832
+BSON_INT32:  CAL_GYRO0_ID = 2424858
+BSON_INT32:  CAL_GYRO0_PRIO = 50
+BSON_DOUBLE: CAL_GYRO0_XOFF = -0.020658
+BSON_DOUBLE: CAL_GYRO0_YOFF = -0.009515
+BSON_DOUBLE: CAL_GYRO0_ZOFF = -0.004834
+BSON_INT32:  CAL_GYRO1_ID = 2490386
+BSON_INT32:  CAL_GYRO1_PRIO = 50
+BSON_DOUBLE: CAL_GYRO1_XOFF = 0.003288
+BSON_DOUBLE: CAL_GYRO1_YOFF = -0.010454
+BSON_DOUBLE: CAL_GYRO1_ZOFF = -0.009293
+BSON_INT32:  CAL_GYRO2_ID = 2752522
+BSON_INT32:  CAL_GYRO2_PRIO = 50
+BSON_DOUBLE: CAL_GYRO2_XOFF = 0.011804
+BSON_DOUBLE: CAL_GYRO2_YOFF = -0.006558
+BSON_DOUBLE: CAL_GYRO2_ZOFF = -0.007015
+BSON_INT32:  GPS_1_CONFIG = 202
+BSON_INT32:  GPS_1_PROTOCOL = 0
+BSON_INT32:  GPS_SAT_INFO = 1
+BSON_INT32:  RC_INPUT_PROTO = 1
+BSON_INT32:  SYS_AUTOSTART = 4001
+BSON_EOO
+BSON decoded 820 bytes (double:21, string:0, bin:0, bool:0, int32:17, int64:0)
+INFO  [param] importing from '/fs/microsd/parameters_backup.bson'
+INFO  [parameters] BSON document size 820 bytes, decoded 820 bytes (INT32:17, FLOAT:21)
+INFO  [parameters] summary: 0/1889 (used/total)
+INFO  [parameters] file: /fs/mtd_params
+INFO  [parameters] storage array: 38/1889 elements (320 bytes total)
+INFO  [parameters] storage array (custom defaults): 0/1889 elements (256 bytes total)
+INFO  [parameters] auto save: on
+param: export: 0 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms
+param: find: 38 events
+param: get: 0 events
+param: set: 38 events, 294us elapsed, 7.74us avg, min 5us max 16us 2.101us rms
+dmesg [28:100]
+INFO  [param] selected parameter backup file /fs/microsd/parameters_backup.bson
+Board architecture defaults: /etc/init.d/rc.board_arch_defaults
+Board defaults: /etc/init.d/rc.board_defaults
+HW arch: PX4_FMU_V6X
+HW type: V6X
+HW FMUM ID: 0x004
+HW BASE ID: 0x000
+PX4 git-hash: 6ea3539157ca358c70a515878b77077af7d4611d
+PX4 version: Release 1.16.0 (17826047)
+OS: NuttX
+OS version: Release 11.0.0 (184549631)
+OS git-hash: 886acbbdb4f061e5c0ce1a76afbcfa7cb7df9849
+Build datetime: Aug  6 2025 15:04:36
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 9.3.1 20200408 (release)
+PX4GUID: 000600000000373833333430510c00270020
+MCU: STM32H7[4|5]xxx, rev. V
+INFO  [bsondump] DECODED_SIZE:5 SAVED_SIZE:-1
+
+INFO  [param] selected parameter default file /fs/mtd_params
+INFO  [param] importing from '/fs/mtd_params'
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [parameters] BSON document size (409936) doesn't match bytes decoded (5)
+ERROR [param] importing from '/fs/mtd_params' failed (-1)
+ERROR [init] param import failed
+[bsondump] reading from /fs/mtd_params
+BSON document size 409936
+BSON_EOO
+BSON decoded 5 bytes (double:0, string:0, bin:0, bool:0, int32:0, int64:0)
+[init] importing from parameter backup
+[bsondump] reading from /fs/microsd/parameters_backup.bson
+BSON document size 925
+BSON_INT32:  CAL_ACC0_ID = 2424858
+BSON_INT32:  CAL_ACC0_PRIO = 50
+BSON_DOUBLE: CAL_ACC0_XOFF = 0.177787
+BSON_DOUBLE: CAL_ACC0_XSCALE = 1.006828
+BSON_DOUBLE: CAL_ACC0_YOFF = 0.031160
+BSON_DOUBLE: CAL_ACC0_YSCALE = 0.998990
+BSON_DOUBLE: CAL_ACC0_ZOFF = -0.022267
+BSON_DOUBLE: CAL_ACC0_ZSCALE = 0.980881
+BSON_INT32:  CAL_ACC1_ID = 2490386
+BSON_INT32:  CAL_ACC1_PRIO = 50
+BSON_DOUBLE: CAL_ACC1_XOFF = 0.080754
+BSON_DOUBLE: CAL_ACC1_YOFF = 0.034149
+BSON_DOUBLE: CAL_ACC1_ZOFF = -0.259253
+BSON_INT32:  CAL_ACC2_ID = 2752522
+BSON_INT32:  CAL_ACC2_PRIO = 50
+BSON_DOUBLE: CAL_ACC2_XOFF = -0.023119
+BSON_DOUBLE: CAL_ACC2_YOFF = -0.059539
+BSON_DOUBLE: CAL_ACC2_ZOFF = -0.058832
+BSON_INT32:  CAL_GYRO0_ID = 2424858
+BSON_INT32:  CAL_GYRO0_PRIO = 50
+BSON_DOUBLE: CAL_GYRO0_XOFF = -0.020658
+BSON_DOUBLE: CAL_GYRO0_YOFF = -0.009515
+BSON_DOUBLE: CAL_GYRO0_ZOFF = -0.004834
+BSON_INT32:  CAL_GYRO1_ID = 2490386
+BSON_INT32:  CAL_GYRO1_PRIO = 50
+BSON_DOUBLE: CAL_GYRO1_XOFF = 0.003288
+BSON_DOUBLE: CAL_GYRO1_YOFF = -0.010454
+BSON_DOUBLE: CAL_GYRO1_ZOFF = -0.009293
+BSON_INT32:  CAL_GYRO2_ID = 2752522
+BSON_INT32:  CAL_GYRO2_PRIO = 50
+BSON_DOUBLE: CAL_GYRO2_XOFF = 0.011804
+BSON_DOUBLE: CAL_GYRO2_YOFF = -0.006558
+BSON_DOUBLE: CAL_GYRO2_ZOFF = -0.007015
+BSON_INT32:  CAL_MAG0_ID = 4395041
+BSON_INT32:  CAL_MAG0_PRIO = 50
+BSON_DOUBLE: CAL_MAG0_XOFF = 0.274174
+BSON_DOUBLE: CAL_MAG0_YOFF = 0.109875
+BSON_DOUBLE: CAL_MAG0_ZOFF = 0.210054
+BSON_INT32:  GPS_1_CONFIG = 202
+BSON_INT32:  GPS_1_PROTOCOL = 0
+BSON_INT32:  GPS_SAT_INFO = 1
+BSON_INT32:  RC_INPUT_PROTO = 1
+BSON_INT32:  SYS_AUTOSTART = 4001
+BSON_EOO
+BSON decoded 925 bytes (double:24, string:0, bin:0, bool:0, int32:19, int64:0)
+INFO  [param] importing from '/fs/microsd/parameters_backup.bson'
+INFO  [parameters] BSON document size 925 bytes, decoded 925 bytes (INT32:19, FLOAT:24)
+INFO  [parameters] summary: 0/1912 (used/total)
+INFO  [parameters] file: /fs/mtd_params
+INFO  [parameters] storage array: 43/1912 elements (352 bytes total)
+INFO  [parameters] storage array (custom defaults): 0/1912 elements (256 bytes total)
+INFO  [parameters] auto save: on
+param: export: 0 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms
+param: find: 43 events
+param: get: 0 events
+param: set: 43 events, 330us elapsed, 7.67us avg, min 5us max 14us 1.973us rms
+dmesg [28:100]
+INFO  [param] selected parameter backup file /fs/microsd/parameters_backup.bson
